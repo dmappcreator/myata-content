@@ -1,0 +1,222 @@
+{
+  "schemaVersion": 2,
+  "updatedAt": "2026-11-20T14:00:00+03:00",
+  "intro": {
+    "enabled": true,
+    "art": "cards",
+    "title": "",
+    "subtitle": "",
+    "note": "",
+    "imageUrl": "https://dmappcreator.github.io/myata-content/images/intro_cards.jpg",
+    "durationMs": 2500
+  },
+  "app": {
+    "name": "Мята",
+    "currencySymbol": "₽",
+    "privacyPolicyUrl": "https://dmappcreator.github.io/myata-content/privacy.html"
+  },
+  "tabs": {
+    "calculator": "Оформление",
+    "offers": "Предложения",
+    "faq": "Вопросы"
+  },
+  "slides": {
+    "autoAdvanceMs": 3500,
+    "items": [
+      {
+        "id": "card",
+        "enabled": true,
+        "imageUrl": "",
+        "title": "Кредитные карты в одном месте",
+        "subtitle": "Сравните условия банков и выберите подходящую"
+      },
+      {
+        "id": "zero",
+        "enabled": true,
+        "imageUrl": "",
+        "title": "Условия до подачи заявки",
+        "subtitle": "Лимит, ставка и льготный период — на сайте банка"
+      },
+      {
+        "id": "limit",
+        "enabled": true,
+        "imageUrl": "",
+        "title": "Решение принимает банк",
+        "subtitle": "Мы не выдаём кредиты. Одобрение не гарантируется"
+      }
+    ]
+  },
+  "calculator": {
+    "title": "Выберите сумму и срок",
+    "amount": {
+      "label": "Вы берёте",
+      "min": 1000,
+      "max": 100000,
+      "step": 1000,
+      "default": 10000
+    },
+    "term": {
+      "label": "На срок",
+      "min": 61,
+      "max": 126,
+      "step": 1,
+      "default": 90,
+      "unitForms": {
+        "one": "день",
+        "few": "дня",
+        "many": "дней"
+      }
+    },
+    "returnLabel": "",
+    "buttonTemplate": "Подобрать на {amount}"
+  },
+  "loading": {
+    "title": "Подбираем предложения",
+    "subtitle": "по вашим параметрам",
+    "stepDurationMs": 1200,
+    "steps": [
+      "Ищем доступные варианты",
+      "Сравниваем условия",
+      "Формируем список предложений"
+    ]
+  },
+  "offersScreen": {
+    "title": "Предложения для вас",
+    "subtitle": "Условия указывает банк. Внимательно прочитайте договор",
+    "buttonText": "Подать заявку",
+    "disclaimer": "Мята — информационный сервис. Мы не выдаём кредиты и не принимаем решения по заявкам: это делает банк. Лимит, ставку, льготный период и стоимость обслуживания определяет банк и указывает на своём сайте и в договоре. Одобрение не гарантируется. Кредит — платная услуга: при просрочке начисляются штрафы и неустойка, кредитная история может ухудшиться.",
+    "emptyText": "Сейчас нет доступных предложений. Загляните позже."
+  },
+  "offers": [
+    {
+      "id": "card-1",
+      "order": 1,
+      "enabled": true,
+      "logoUrl": "",
+      "link": "https://t.leads.tech/click/1657/410/",
+      "tag": "Кредитная карта",
+      "conditionsText": "Кредитная карта Альфа-Банк",
+      "details": [
+        "Возраст заёмщика, лимит, ставка, льготный период и стоимость обслуживания указаны на сайте банка и в договоре."
+      ],
+      "adLabel": "Реклама. АО «Альфа-Банк», ИНН 7728168971"
+    },
+    {
+      "id": "card-2",
+      "order": 2,
+      "enabled": true,
+      "logoUrl": "",
+      "link": "https://t.leads.tech/click/1657/409/",
+      "tag": "Кредитная карта",
+      "conditionsText": "Кредитная карта Т-Банк",
+      "details": [
+        "Возраст заёмщика, лимит, ставка, льготный период и стоимость обслуживания указаны на сайте банка и в договоре."
+      ],
+      "adLabel": "Реклама. АО «ТБанк», ИНН 7710140679"
+    },
+    {
+      "id": "card-3",
+      "order": 3,
+      "enabled": true,
+      "logoUrl": "",
+      "link": "https://t.leads.tech/click/1657/1750/",
+      "tag": "Кредитная карта",
+      "conditionsText": "Кредитная карта Сбербанк",
+      "details": [
+        "Возраст заёмщика, лимит, ставка, льготный период и стоимость обслуживания указаны на сайте банка и в договоре."
+      ],
+      "adLabel": "Реклама. ПАО Сбербанк, ИНН 7707083893"
+    },
+    {
+      "id": "card-4",
+      "order": 4,
+      "enabled": true,
+      "logoUrl": "",
+      "link": "https://t.leads.tech/click/1657/1752/",
+      "tag": "Кредитная карта",
+      "conditionsText": "Кредитная карта ВТБ",
+      "details": [
+        "Возраст заёмщика, лимит, ставка, льготный период и стоимость обслуживания указаны на сайте банка и в договоре."
+      ],
+      "adLabel": "Реклама. Банк ВТБ (ПАО), ИНН 7702070139"
+    }
+  ],
+  "faq": {
+    "title": "Вопросы и ответы",
+    "subtitle": "Коротко о том, как работает Мята",
+    "items": [
+      {
+        "id": "what",
+        "enabled": true,
+        "question": "Что такое Мята?",
+        "answer": "Это сервис подбора кредитных карт. Мы показываем предложения банков и открываем их сайты. Сами карты и кредиты мы не выдаём, банком не являемся и решений по заявкам не принимаем."
+      },
+      {
+        "id": "apply",
+        "enabled": true,
+        "question": "Как оформить карту?",
+        "answer": "Выберите подходящее предложение и нажмите «Подать заявку». Откроется сайт банка, где вы заполняете заявку. Решение по ней принимает банк."
+      },
+      {
+        "id": "who",
+        "enabled": true,
+        "question": "Кто может получить карту?",
+        "answer": "У каждого банка свои требования. Обычно нужны возраст от 18 лет и паспорт гражданина РФ. Точный список условий смотрите на сайте выбранного банка."
+      },
+      {
+        "id": "cost",
+        "enabled": true,
+        "question": "Сколько стоит кредитная карта?",
+        "answer": "Лимит, процентную ставку, льготный период, плату за обслуживание и комиссии определяет банк и указывает на своём сайте и в договоре. Перед оформлением внимательно проверьте условия, в том числе ставку после льготного периода и комиссию за снятие наличных."
+      },
+      {
+        "id": "overdue",
+        "enabled": true,
+        "question": "Что будет, если не вносить платежи вовремя?",
+        "answer": "Банк начисляет штрафы и неустойку, а информация о просрочке передаётся в бюро кредитных историй, что ухудшает вашу кредитную историю. Вносите обязательный платёж по карте вовремя."
+      },
+      {
+        "id": "legal",
+        "enabled": true,
+        "question": "Как проверить, что банк работает легально?",
+        "answer": "У банка должна быть действующая лицензия Банка России. Проверить её можно на сайте cbr.ru по названию или ИНН банка."
+      },
+      {
+        "id": "what_en",
+        "enabled": true,
+        "question": "What is Myata?",
+        "answer": "Myata is a credit card comparison service. We show offers from banks and open their websites. We are not a bank, do not issue cards or loans and do not make decisions on applications."
+      },
+      {
+        "id": "apply_en",
+        "enabled": true,
+        "question": "How do I apply for a card?",
+        "answer": "Choose a suitable offer and tap \"Apply\". The bank's website will open, where you fill in the application. The bank itself makes the decision."
+      },
+      {
+        "id": "who_en",
+        "enabled": true,
+        "question": "Who can get a card?",
+        "answer": "Each bank has its own requirements. Usually you must be at least 18 years old and hold a Russian passport. See the exact conditions on the selected bank's website."
+      },
+      {
+        "id": "cost_en",
+        "enabled": true,
+        "question": "How much does a credit card cost?",
+        "answer": "The limit, interest rate, grace period, service fee and commissions are set by the bank and stated on its website and in the contract. Check the terms carefully before applying, including the rate after the grace period and the cash withdrawal fee."
+      },
+      {
+        "id": "overdue_en",
+        "enabled": true,
+        "question": "What happens if I don't pay on time?",
+        "answer": "The bank charges fines and penalties, and the delay is reported to credit bureaus, which worsens your credit history. Make the required card payment on time."
+      },
+      {
+        "id": "legal_en",
+        "enabled": true,
+        "question": "How can I check that a bank operates legally?",
+        "answer": "A bank must hold a valid Bank of Russia license. You can check it on cbr.ru by the bank's name or tax ID (INN)."
+      }
+    ]
+  }
+}
